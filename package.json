@@ -1,0 +1,23 @@
+{
+  "name": "isbn-lookup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An installable ISBN lookup PWA with rich public book metadata.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node server.cjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "check": "node scripts/check.mjs && node --test"
+  },
+  "dependencies": {
+    "dotenv": "^17.1.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "pngjs": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
